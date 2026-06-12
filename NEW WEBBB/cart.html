@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | L'Aura Perfumes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">L'AURA</div>
+        <nav>
+            <a href="index.html">Shop</a>
+            <a href="cart.html" class="active">
+                Cart (<span id="cart-count">0</span>)
+            </a>
+        </nav>
+    </header>
+
+    <main class="cart-container">
+        <h2>Your Shopping Cart</h2>
+        
+        <div id="cart-items-container">
+            </div>
+
+        <div class="cart-summary" id="cart-summary">
+            <h3>Total: $<span id="cart-total-price">0.00</span></h3>
+            <button class="checkout-btn" onclick="alert('Thank you for your order!')">Proceed to Checkout</button>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
